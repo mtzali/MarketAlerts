@@ -1,0 +1,6 @@
+Ticker,Company,Sector,Sector_ETF,Sector_Score,Price,ATR,Entry_Zone_Low,Entry_Zone_High,Limit_Buy_Price,Entry_Method,Shares,Investment,Entry_Price,Stop_Loss,Stop_Loss_Pct,Take_Profit,Take_Profit_Pct,Take_Profit_Extended,Potential_Loss,Potential_Gain,Risk_Reward,Max_Hold_Days,Market_Mode,Volume,Analyst_Rating,Recommendation
+EDHL,Everbright Digital Holding Ltd,Communication Services,XLC,62.3344845465167,7.51,0.27,7.38,7.59,7.59,ATR-based,266,1997.66,7.51,6.97,-7.2,8.32,10.8,8.86,165.19,193.91,1.17,21,NEUTRAL,2023586,,CONSIDER
+LFTO,Liftoff Mobile Inc,Communication Services,XLC,62.3344845465167,24.84,1.78,23.95,25.37,25.37,ATR-based,80,1987.2,24.84,21.28,-14.3,30.18,21.5,33.74,327.52,384.48,1.17,21,NEUTRAL,1811262,1.55,CONSIDER
+ZIP,ZipRecruiter Inc,Communication Services,XLC,62.3344845465167,6.64,0.53,6.38,6.8,6.8,ATR-based,301,1998.64,6.64,5.58,-16.0,8.23,23.9,9.29,366.92,430.73,1.17,21,NEUTRAL,1306875,2.6,CONSIDER
+ALH,Alliance Laundry Holdings Inc,Consumer Cyclical,XLY,54.439681065905766,25.99,0.83,25.57,26.24,26.24,ATR-based,76,1975.24,25.99,24.33,-6.4,28.48,9.6,30.14,145.08,170.32,1.17,21,NEUTRAL,1934125,1.38,CONSIDER
+LIND,Lindblad Expeditions Holdings Inc,Consumer Cyclical,XLY,54.439681065905766,40.54,2.27,39.41,41.22,41.22,ATR-based,49,1986.46,40.54,36.0,-11.2,47.35,16.8,51.89,255.83,300.32,1.17,21,NEUTRAL,12320207,2.43,CONSIDER
