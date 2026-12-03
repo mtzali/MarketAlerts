@@ -1,0 +1,2 @@
+Ticker,Company,Sector,Sector_ETF,Sector_Score,Price,ATR,Entry_Zone_Low,Entry_Zone_High,Limit_Buy_Price,Entry_Method,Shares,Investment,Entry_Price,Stop_Loss,Stop_Loss_Pct,Take_Profit,Take_Profit_Pct,Take_Profit_Extended,Potential_Loss,Potential_Gain,Risk_Reward,Max_Hold_Days,Market_Mode,Volume,Analyst_Rating,Recommendation
+NWL,Newell Brands Inc,Consumer Defensive,XLP,51.951979574817805,6.65,0.35,6.48,6.76,6.76,ATR-based,1503,9994.95,6.65,5.95,-10.5,7.7,15.8,8.4,1209.92,1420.33,1.17,21,NEUTRAL,8925371,2.5,CONSIDER
