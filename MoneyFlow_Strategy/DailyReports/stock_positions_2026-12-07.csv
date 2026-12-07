@@ -1,0 +1,3 @@
+Ticker,Company,Sector,Sector_ETF,Sector_Score,Price,ATR,Entry_Zone_Low,Entry_Zone_High,Limit_Buy_Price,Entry_Method,Shares,Investment,Entry_Price,Stop_Loss,Stop_Loss_Pct,Take_Profit,Take_Profit_Pct,Take_Profit_Extended,Potential_Loss,Potential_Gain,Risk_Reward,Max_Hold_Days,Market_Mode,Volume,Analyst_Rating,Recommendation
+MGNI,Magnite Inc,Communication Services,XLC,53.475315600397984,30.17,1.31,29.52,30.56,30.56,ATR-based,165,4978.05,30.17,27.55,-8.7,34.1,13.0,36.72,497.15,583.6,1.17,21,RISK_OFF,4566678,1.28,CONSIDER
+RBLX,Roblox Corp,Communication Services,XLC,53.475315600397984,63.45,3.52,61.69,64.51,64.51,ATR-based,78,4949.1,63.45,56.41,-11.1,74.01,16.6,81.05,631.49,741.31,1.17,21,RISK_OFF,17358054,2.36,CONSIDER
