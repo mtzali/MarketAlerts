@@ -1,3 +1,4 @@
 timestamp,score,regime,strength_count,weakness_count,momentum_count,SPY_price,SPY_chg,QQQ_price,QQQ_chg,IWM_price,IWM_chg,XLK_price,XLK_chg,XLF_price,XLF_chg,spy_vwap,vwap_diff_pct
 2026-12-10 13:59:58,0,BEARISH,12,27,3,717.52,-1.0,645.67,-1.23,269.54,-1.06,158.8,-1.29,55.76,-0.78,722.29,0.32
 2026-12-10 14:58:20,1,BEARISH,77,111,17,722.02,-0.38,655.06,0.21,268.88,-1.31,161.45,0.36,55.88,-0.57,721.2,0.1
+2026-12-10 15:57:59,0,BEARISH,56,173,8,713.14,-1.6,643.12,-1.62,267.03,-1.99,157.8,-1.91,55.33,-1.55,718.76,-0.79
