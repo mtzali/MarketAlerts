@@ -1,0 +1,2 @@
+Ticker,Company,Sector,Sector_ETF,Sector_Score,Price,ATR,Entry_Zone_Low,Entry_Zone_High,Limit_Buy_Price,Entry_Method,Shares,Investment,Entry_Price,Stop_Loss,Stop_Loss_Pct,Take_Profit,Take_Profit_Pct,Take_Profit_Extended,Potential_Loss,Potential_Gain,Risk_Reward,Max_Hold_Days,Market_Mode,Volume,Analyst_Rating,Recommendation
+LFTO,Liftoff Mobile Inc,Communication Services,XLC,53.922386115739215,26.92,1.71,26.07,27.43,27.43,ATR-based,371,9987.32,26.92,23.5,-12.7,32.05,19.1,35.47,1459.14,1712.91,1.17,21,RISK_OFF,2120294,1.55,CONSIDER
