@@ -1,0 +1,2 @@
+timestamp,score,regime,strength_count,weakness_count,momentum_count,SPY_price,SPY_chg,QQQ_price,QQQ_chg,IWM_price,IWM_chg,XLK_price,XLK_chg,XLF_price,XLF_chg,UPRO_price,UPRO_S1,UPRO_PP,UPRO_R1,TQQQ_price,TQQQ_S1,TQQQ_PP,TQQQ_R1
+2026-12-14 13:59:27,4,TRENDING,20,11,4,707.73,0.35,641.95,0.22,265.09,0.7,156.39,0.2,54.64,0.6,110.16,105.52,112.98,116.85,45.92,42.37,46.14,48.15
